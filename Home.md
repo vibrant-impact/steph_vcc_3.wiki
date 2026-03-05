@@ -1,16 +1,10 @@
-# Welcome to the Layout Lab
+# Welcome to the Responsive Layout Patterns Library
 
-The **Layout Lab** is a library of unique, production-ready CSS patterns. As a graphic design graduate and coding student, I built this repository to explore how modular CSS can solve complex responsive design challenges.
+This library is a dedicated collection of modern CSS Grid and Flexbox experiments. It serves as a visual and technical reference for developers looking to implement fluid, production-ready layouts in web applications.
 
-## 🛠 Design Philosophy
-* **Visual Precision:** Every pattern is designed with a "design-first" mindset, ensuring balance and hierarchy.
-* **Clean Code:** I utilize a strict **camelCase** naming convention for all CSS classes (e.g., `.mainGridContainer`) to ensure the code remains readable and professional.
-* **Responsiveness:** No layout is static. Every experiment in this lab is built to fluidly adapt from mobile to desktop.
-
-## 📁 Pattern Categories
-1.  **Grid Experiments:** Deep dives into CSS Grid, focusing on "Bento" and masonry styles.
-2.  **Flexbox Mastery:** Exploring 1D layouts that require complex alignment.
-3.  **Responsive Patterns:** Hybrid layouts that shift logic between breakpoints.
+### 🧪 The Layout Lab
+Each experiment within this repository is designed to solve common UI challenges, from dashboard "Bento" grids to complex responsive navigation systems.
 
 ---
-*This repository is part of a VCC assignment focusing on Wiki documentation and License management.*
+[Description](./Description) | [Installation](./Installation) | [Usage](./Usage) | [Contributing](./Contributing) | [Credits](./Credits)
+
