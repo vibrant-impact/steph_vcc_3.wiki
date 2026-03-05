@@ -1,5 +1,3 @@
-# Project Description
-
 The **Responsive Layout Patterns Library** is a curated set of components built with **React** and **Vite**. The primary goal is to demonstrate high-level CSS proficiency by creating layouts that are both aesthetically balanced and technically robust.
 
 ### Core Objectives:
