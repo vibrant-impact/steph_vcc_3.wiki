@@ -14,5 +14,3 @@ To use a specific pattern in your own project:
 2.  Locate the relevant `.tsx` file (e.g., `GridPatterns.tsx`).
 3.  Review the JSX structure and the associated CSS logic in the `styles` directory to replicate the layout.
 
----
-[Home](./Home) | [Description](./Description) | [Installation](./Installation) | [Contributing](./Contributing) | [Credits](./Credits)
