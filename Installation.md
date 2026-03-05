@@ -16,5 +16,3 @@ Follow these steps to set up the Layout Lab on your local machine.
 4.  **Run Development Server:**
     `npm run dev`
 
----
-[Home](./Home) | [Description](./Description) | [Usage](./Usage) | [Contributing](./Contributing) | [Credits](./Credits)
