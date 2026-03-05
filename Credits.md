@@ -1,5 +1,3 @@
-# Credits
-
 The **Responsive Layout Patterns Library** was built using a combination of modern design tools and development frameworks.
 
 ### 🛠️ Development Tools
