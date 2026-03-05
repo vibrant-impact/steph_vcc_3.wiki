@@ -9,5 +9,3 @@ The **Responsive Layout Patterns Library** is a curated set of components built 
 
 ---
 [Home](./Home) | [Installation](./Installation) | [Usage](./Usage) | [Contributing](./Contributing) | [Credits](./Credits)
-
-**© 2026 Responsive Layout Patterns Library | Built for VCC Portfolio**
