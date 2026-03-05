@@ -10,5 +10,3 @@ This repository is primarily an academic project for a Web and Mobile Developmen
 ### Code of Conduct
 Please ensure all interactions in the Issues and Discussions tabs remain professional, respectful, and constructive.
 
----
-[Home](./Home) | [Description](./Description) | [Installation](./Installation) | [Usage](./Usage) | [Credits](./Credits)
