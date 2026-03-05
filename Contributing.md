@@ -1,5 +1,3 @@
-# Contributing
-
 This repository is primarily an academic project for a Web and Mobile Development program. While the project is currently closed to external code contributions to maintain the integrity of the assignment, I value community feedback.
 
 ### How to Help
