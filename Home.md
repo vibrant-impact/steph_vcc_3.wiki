@@ -5,6 +5,4 @@ This library is a dedicated collection of modern CSS Grid and Flexbox experiment
 ### 🧪 The Layout Lab
 Each experiment within this repository is designed to solve common UI challenges, from dashboard "Bento" grids to complex responsive navigation systems.
 
----
-[Description](./Description) | [Installation](./Installation) | [Usage](./Usage) | [Contributing](./Contributing) | [Credits](./Credits)
 
