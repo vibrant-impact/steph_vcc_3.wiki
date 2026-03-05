@@ -1,5 +1,3 @@
-# Installation Guide
-
 Follow these steps to set up the Layout Lab on your local machine.
 
 ### Prerequisites
