@@ -7,5 +7,5 @@ The **Responsive Layout Patterns Library** was built using a combination of mode
 * **Tailwind CSS:** For the utility-first styling system that powers the responsive layouts.
 
 ### 🎓 Academic Support
-* **Vancouver Community College (VCC):** Special thanks to the instructors in the Web and Mobile Development with AI program for the project guidelines and technical support.
+* **triOS College:** Special thanks to the instructors in the Web and Mobile Development with AI program for the project guidelines and technical support.
 * **Open Source Community:** Credit to the maintainers of React Router for the robust navigation logic used throughout this app.
