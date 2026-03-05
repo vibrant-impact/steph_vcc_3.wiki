@@ -1,5 +1,3 @@
-# Welcome to the Responsive Layout Patterns Library
-
 This library is a dedicated collection of modern CSS Grid and Flexbox experiments. It serves as a visual and technical reference for developers looking to implement fluid, production-ready layouts in web applications.
 
 ### 🧪 The Layout Lab
