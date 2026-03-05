@@ -18,5 +18,3 @@ Follow these steps to set up the Layout Lab on your local machine.
 
 ---
 [Home](./Home) | [Description](./Description) | [Usage](./Usage) | [Contributing](./Contributing) | [Credits](./Credits)
-
-**© 2026 Responsive Layout Patterns Library | Built for VCC Portfolio**
