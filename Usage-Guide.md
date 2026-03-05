@@ -1,5 +1,3 @@
-# Usage Guide
-
 The **Responsive Layout Patterns Library** is designed to be used as a visual reference and a code boilerplate for modern web interfaces.
 
 ### 🌐 Live Preview
