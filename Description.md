@@ -7,5 +7,3 @@ The **Responsive Layout Patterns Library** is a curated set of components built 
 * **Flexbox Fluidity:** Creating 1D layouts that adapt to content size.
 * **Mobile-First Design:** Ensuring every pattern is optimized for smaller viewports before scaling up.
 
----
-[Home](./Home) | [Installation](./Installation) | [Usage](./Usage) | [Contributing](./Contributing) | [Credits](./Credits)
